@@ -4,6 +4,6 @@ const boton = document.querySelector("#boton");
 const mensaje = document.querySelector("#mensaje");
 
 boton.addEventListener("click", () => {
-  puntos += 1;
+  puntos += 2;
   contador.textContent = puntos;
 });
