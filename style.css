@@ -34,3 +34,13 @@ body {
   min-height: 1.5em;
   font-weight: bold;
 }
+
+#boton {
+  background: #2563eb;
+  color: white;
+  border-radius: 20px;
+}
+#contador {
+  color: #1d4ed8;
+  font-size: 4rem;
+}
