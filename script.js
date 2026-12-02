@@ -7,3 +7,7 @@ boton.addEventListener("click", () => {
   puntos += 2;
   contador.textContent = puntos;
 });
+if (puntos >= 20) {
+ mensaje.textContent = "¡Objetivo alcanzado!";
+}
+
