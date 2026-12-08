@@ -10,4 +10,7 @@ boton.addEventListener("click", () => {
   if (puntos === 5) {
     mensaje.textContent = "¡Enhorabuena!";
   }
+  else{
+    mensaje.textContent = "";
+  }
 });
